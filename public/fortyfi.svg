@@ -1,0 +1,114 @@
+<svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Front Face Gradient -->
+    <linearGradient id="frontFaceGrad" x1="190" y1="50" x2="280" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#00F5FF" />
+      <stop offset="45%" stopColor="#00BFFF" />
+      <stop offset="100%" stopColor="#0052D9" />
+    </linearGradient>
+
+    <!-- Dark Extrusion Side Gradient (Depth) -->
+    <linearGradient id="sideDarkGrad" x1="180" y1="50" x2="270" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#002D5A" />
+      <stop offset="50%" stopColor="#00183B" />
+      <stop offset="100%" stopColor="#00091A" />
+    </linearGradient>
+
+    <!-- Highlight Edge Gradient -->
+    <linearGradient id="lightHighlight" x1="190" y1="35" x2="280" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#FFF" stopOpacity="0.8" />
+      <stop offset="35%" stopColor="#00F5FF" opacity="0.4" />
+      <stop offset="100%" stopColor="#00BFFF" opacity="0.0" />
+    </linearGradient>
+
+    <!-- Circuit Traces Gradient -->
+    <linearGradient id="traceLineGrad" x1="70" y1="120" x2="190" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#00F5FF" />
+      <stop offset="100%" stopColor="#0052D9" />
+    </linearGradient>
+
+    <!-- Premium Silver Chromium Gradient for Wordmark -->
+    <linearGradient id="silverChrome" x1="102" y1="200" x2="298" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#FFFFFF" />
+      <stop offset="38%" stopColor="#F1F5F9" />
+      <stop offset="48%" stopColor="#CBD5E1" />
+      <stop offset="50%" stopColor="#475569" />
+      <stop offset="52%" stopColor="#334155" />
+      <stop offset="65%" stopColor="#94A3B8" />
+      <stop offset="100%" stopColor="#E2E8F0" />
+    </linearGradient>
+
+    {/* Glow Filter for Nodes */}
+    <filter id="glowFilt" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- CIRCUIT TRACES -->
+  <g opacity="0.95">
+    <path d="M 95 90 L 135 90 L 155 110 L 190 110" stroke="url(#traceLineGrad)" strokeWidth="2" strokeLinecap="round" />
+    <path d="M 75 125 L 140 125 L 155 140 L 190 140" stroke="url(#traceLineGrad)" strokeWidth="2" strokeLinecap="round" />
+    <path d="M 105 160 L 145 160 L 160 145 L 190 145" stroke="url(#traceLineGrad)" strokeWidth="2" strokeLinecap="round" />
+    <circle cx="95" cy="90" r="3.5" fill="#00F5FF" stroke="#031326" strokeWidth="1" />
+    <circle cx="75" cy="125" r="3.5" fill="#00F5FF" stroke="#031326" strokeWidth="1" />
+    <circle cx="105" cy="160" r="3.5" fill="#00F5FF" stroke="#031326" strokeWidth="1" />
+  </g>
+
+  <!-- 3D DUAL F ICON -->
+  <g>
+    <!-- Left F side extrusion -->
+    <path d="M190,80 L182,88 L182,188 L190,180 Z" fill="url(#sideDarkGrad)" />
+    <path d="M190,180 L182,188 L202,178 L210,170 Z" fill="url(#sideDarkGrad)" />
+    <path d="M210,170 L202,178 L202,138 L210,130 Z" fill="url(#sideDarkGrad)" />
+    <path d="M240,115 L232,123 L202,138 L210,130 Z" fill="url(#sideDarkGrad)" />
+    <path d="M240,115 L232,123 L232,103 L240,95 Z" fill="url(#sideDarkGrad)" />
+    <path d="M210,110 L202,118 L202,138 L210,130 Z" fill="url(#sideDarkGrad)" />
+    <path d="M250,70 L242,78 L202,98 L210,90 Z" fill="url(#sideDarkGrad)" />
+    <path d="M250,70 L242,78 L242,58 L250,50 Z" fill="url(#sideDarkGrad)" />
+
+    <!-- Right F side extrusion -->
+    <path d="M220,65 L212,73 L212,173 L220,165 Z" fill="url(#sideDarkGrad)" />
+    <path d="M220,165 L212,173 L232,163 L240,155 Z" fill="url(#sideDarkGrad)" />
+    <path d="M240,115 L232,123 L232,163 L240,155 Z" fill="url(#sideDarkGrad)" />
+    <path d="M270,100 L262,108 L232,123 L240,115 Z" fill="url(#sideDarkGrad)" />
+    <path d="M270,100 L262,108 L262,88 L270,80 Z" fill="url(#sideDarkGrad)" />
+    <path d="M240,95 L232,103 L232,123 L240,115 Z" fill="url(#sideDarkGrad)" />
+    <path d="M280,55 L272,63 L232,83 L240,75 Z" fill="url(#sideDarkGrad)" />
+    <path d="M280,55 L272,63 L272,43 L280,35 Z" fill="url(#sideDarkGrad)" />
+
+    <!-- Main Front Faces -->
+    <path d="M190,80 L250,50 L250,70 L210,90 L210,110 L240,95 L240,115 L210,130 L210,170 L190,180 Z" fill="url(#frontFaceGrad)" />
+    <path d="M220,65 L280,35 L280,55 L240,75 L240,95 L270,80 L270,100 L240,115 L240,155 L220,165 Z" fill="url(#frontFaceGrad)" />
+
+    <!-- Isometric Top Bevel Highlights -->
+    <path d="M190,80 L250,50 L242,54 L190,80 Z" fill="url(#lightHighlight)" />
+    <path d="M210,110 L240,95 L234,98 L210,110 Z" fill="url(#lightHighlight)" />
+    <path d="M220,65 L280,35 L272,39 L220,65 Z" fill="url(#lightHighlight)" />
+    <path d="M240,95 L270,80 L264,83 L240,95 Z" fill="url(#lightHighlight)" />
+  </g>
+
+  <!-- CHROMIUM GEOMETRIC WORDMARK -->
+  <g>
+    <path fillRule="evenodd" d="M102,200 L118,200 L118,203 L105,203 L105,208 L114,208 L114,211 L105,211 L105,220 L102,220 Z M134,200 L146,200 L148,202 L148,218 L146,220 L134,220 L132,218 L132,202 Z M135,203 L145,203 L145,217 L135,217 Z M162,200 L175,200 C177,200 178,201 178,203 L178,208 C178,210 177,211 175,211 L165,211 L165,220 L162,220 Z M165,203 L175,203 L175,208 L165,208 Z M171,211 L178,220 L174,220 L168,211 Z M192,200 L208,200 L208,203 L201.5,203 L201.5,220 L198.5,220 L198.5,203 L192,203 Z M252,200 L268,200 L268,203 L255,203 L255,208 L264,208 L264,211 L255,211 L255,220 L252,220 Z M282,200 L285.5,200 L290,207.5 L294.5,200 L298,200 L291.5,210 L291.5,220 L288.5,220 L288.5,210 Z" fill="url(#silverChrome)" />
+    <path d="M228.5,200 L231.5,200 L231.5,220 L228.5,220 Z" fill="url(#frontFaceGrad)" />
+  </g>
+
+  <!-- ACCENT DIVIDER LINE -->
+  <g>
+    <path d="M 90 234 L 188 234" stroke="url(#traceLineGrad)" strokeWidth="1.5" strokeOpacity="0.85" />
+    <rect x="195" y="233" width="10" height="2.5" fill="#00BFFF" rx="1" />
+    <path d="M 212 234 L 310 234" stroke="url(#traceLineGrad)" strokeWidth="1.5" strokeOpacity="0.85" />
+  </g>
+
+  <!-- TAGLINE -->
+  <text x="200" y="256" fontSize="7" fontFamily="'Inter', system-ui, sans-serif" letterSpacing="0.18em" textAnchor="middle" fontWeight="bold">
+    <tspan fill="#A0AEC0" fillOpacity="0.8">FORTIFYING YOUR </tspan>
+    <tspan fill="#00BFFF">BUSINESS</tspan>
+    <tspan fill="#A0AEC0" fillOpacity="0.8">, CODING YOUR </tspan>
+    <tspan fill="#00BFFF">FUTURE</tspan>
+  </text>
+</svg>
